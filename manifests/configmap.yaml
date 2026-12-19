@@ -73,15 +73,15 @@ data:
       <header>LW Mart</header>
       <main>
         <section class="hero">
-          <p class="release">Release v1.0</p>
-          <h1>Discover your next upgrade.</h1>
+          <p class="release">Release v2.0</p>
+          <h1>Explore our latest Collections</h1>
           <p>Technology, fashion and everyday essentials.</p>
         </section>
         <section class="products">
           <article>
             <h2>Smartphones</h2>
             <p>Explore mobile devices</p>
-            <p class="price">Rs. 19,999</p>
+            <p class="price">Rs. 17,000</p>
           </article>
           <article>
             <h2>Laptops</h2>

@@ -3,7 +3,7 @@ kind: Deployment
 metadata:
   name: storefront
 spec:
-  replicas: 2
+  replicas: 3
 
   selector:
     matchLabels:
@@ -14,7 +14,7 @@ spec:
       labels:
         app: storefront
       annotations:
-        release-version: "v1.0"
+        release-version: "v2.0"
 
     spec:
       containers:
