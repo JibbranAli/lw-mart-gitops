@@ -1,0 +1,26 @@
+apiVersion: argoproj.io/v1alpha1
+kind: Application
+metadata:
+  name: lw-mart-dev
+  namespace: argocd
+spec:
+  project: default
+  source:
+    repoURL: https://github.com/JibbranAli/lw-mart-gitops.git
+    targetRevision: main
+    path: helm/lw-mart
+    helm:
+      valueFiles:
+        - values-dev.yaml
+
+  destination:
+    server: https://kubernetes.default.svc
+    namespace: lw-helm-dev
+
+  syncPolicy:
+    automated:
+      prune: true
+      selfHeal: true
+    syncOptions:
+      - CreateNamespace=true
+
