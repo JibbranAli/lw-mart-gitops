@@ -16,7 +16,7 @@ spec:
       labels:
         app: storefront
       annotations:
-        release-version: "v2.0"
+        release-version: "v3.0"
 
     spec:
       containers:
