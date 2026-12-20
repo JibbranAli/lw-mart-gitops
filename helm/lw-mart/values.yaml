@@ -1,0 +1,10 @@
+replicaCount: 1
+
+image:
+  repository: nginx
+  tag: alpine
+
+environment: development
+
+service:
+  port: 80
